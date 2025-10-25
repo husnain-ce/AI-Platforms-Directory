@@ -151,6 +151,4 @@
 
 ---
 
-### Want a spreadsheet?
-If you need this as CSV/Google Sheet (columns: *Category · Region · Name · Link · Notes*), ask and I’ll generate it instantly.
 
